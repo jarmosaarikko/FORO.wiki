@@ -1,4 +1,5 @@
 Welcome!
-Forestry information management throught taxonomies, vocabularies, ontologies, knowledge graphs and data models.
+
+Originally gathering information about Forestry information management throught taxonomies, vocabularies and ontologies but may now include also knowledge graphs and data models.
 
 
