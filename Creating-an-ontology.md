@@ -1,6 +1,6 @@
 We have not seen a full forest ontology covering all the categories in GFDC.  We have same taxonomies with alphabethical listings of terms (in multilingual thesauri) and concepts with definitions (often monolingual).  The definitions may provide additional information for creating relationships between the concepts.
 
-## How to move from simple taxonomies towards an ontology and further to knowledge graphs?
+**How to move from simple taxonomies towards an ontology and further to knowledge graphs?**
 
 If you do not yet know how to do this, here is a prompt you could try with your favourite AI tool - you should get instructions how to get going (if you have improvements or a better one, please let me know):
 - You are also an expert terminologist
@@ -11,5 +11,6 @@ If you do not yet know how to do this, here is a prompt you could try with your 
 - List the reasons for committing each phase. Give the sources to the instructions you provide.
 
 I'm going to try this.
+
 --
 Jarmo Saarikko
