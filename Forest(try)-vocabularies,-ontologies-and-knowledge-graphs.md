@@ -16,7 +16,9 @@ Wikidata concepts: "forest terminology" [Q81844856](http://www.wikidata.org/enti
 - ?
 
 ## Printed vocabularies digitized and available online
-- Lexicon Forestale (1979) http://hdl.handle.net/10138/27720 - fi-sv-en-de-ru
+- [Lexicon Forestale](http://hdl.handle.net/10138/27720)  (1979) - fi-sv-en-de-ru
+- [Compilation of forestry terms and definitions](https://efi.int/sites/default/files/files/publication-bank/2018/ir_06.pdf), European Forest Institute, Internal Report No. 6, 2002
+- [IV A hierarchical terminology for more or less natural forests in relation to sustainable management and biodiversity conservation](https://www.fao.org/4/Y4171E/Y4171E54.htm) by Erik Buchwald. Prepared September 2002 for Forest Ecology and Management. SECOND EXPERT MEETING ON HARMONIZING FOREST-RELATED DEFINITIONS FOR USE BY VARIOUS STAKEHOLDERS. Note: Copyright FAO.
 
 ## Printed vocabularies still valid and in use
 - Vocabularies with definitions are preferred.
