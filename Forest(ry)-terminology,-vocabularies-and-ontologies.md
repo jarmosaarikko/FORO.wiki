@@ -34,8 +34,7 @@ Wikidata concepts: "forest terminology" [Q81844856](http://www.wikidata.org/enti
 - IUFRO World Series Vol. 1 - Vocabulary of Forest Management
 
 ## Printed vocabularies still valid and in use
-- Vocabularies with definitions are preferred.
+- Vocabularies with definitions are preferred, often monolingual.
 
-
-
-### Monolingual with definitions
+## Previous work
+Kaennel Dobbertin, Michèle  & Prüller, Renate (eds.) (2002) [Forest Terminology: Living Expert Knowledge - How to Get Society to Understand Forest Terminology](https://www.iufro.org/media/fileadmin/publications/occasional-papers/op14.pdf). Proceedings of the 6.03.02/SilvaVoc Group Session at the IUFRO World Congress 2000, and Selected Contributions on Forest Terminology. 82 pages. IUFRO Occasional Paper 14.
