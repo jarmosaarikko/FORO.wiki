@@ -15,6 +15,7 @@ Wikidata concepts: "forest terminology" [Q81844856](http://www.wikidata.org/enti
    - multilingual version. This version has the alphabethical list of concepts mapped with the categories.
 - [Diccionario Forestal](https://secforestales.org/diccionario_forestal_secf_publico) by SECF in Spain.
 - [FAO Terminology Portal](https://www.fao.org/faoterm/language-resources/en)
+- USDA/FS Fire Effects Information System - [Glossary](https://research.fs.usda.gov/feis/glossary)
 
 ## Printed vocabularies digitized and available online
 
@@ -35,6 +36,9 @@ Wikidata concepts: "forest terminology" [Q81844856](http://www.wikidata.org/enti
 
 ## Printed vocabularies still valid and in use
 - Vocabularies with definitions are preferred, often monolingual.
+- Fored-Robertson, F.C. 1971. Terminology of forest science, technology, practice and products - English-language version. Multilingual forestry terminology series, no.1. 248 pages. Authorized by the Joint FAO/IUFRO Committee on Forest Bibliography and Terminology. Washington : Society of American Foresters.  Bibliographic record at [UNESCO](https://unesdoc.unesco.org/ark:/48223/pf0000003673)
 
 ## Previous work
-Kaennel Dobbertin, Michèle  & Prüller, Renate (eds.) (2002) [Forest Terminology: Living Expert Knowledge - How to Get Society to Understand Forest Terminology](https://www.iufro.org/media/fileadmin/publications/occasional-papers/op14.pdf). Proceedings of the 6.03.02/SilvaVoc Group Session at the IUFRO World Congress 2000, and Selected Contributions on Forest Terminology. 82 pages. IUFRO Occasional Paper 14.
+- Kaennel Dobbertin, Michèle  & Prüller, Renate (Eds.) 2002. [Forest Terminology: Living Expert Knowledge - How to Get Society to Understand Forest Terminology](https://www.iufro.org/media/fileadmin/publications/occasional-papers/op14.pdf). Proceedings of the 6.03.02/SilvaVoc Group Session at the IUFRO World Congress 2000, and Selected Contributions on Forest Terminology. 82 pages. IUFRO Occasional Paper 14.
+- International Bibliography of Dictionaries, Glossaries and Terminological Publications in Forestry and Related Sciences. Occasional Paper No. 8.
+   -  Prüller, Renate (Ed.) 1997. "This bibliography provides an overview of and knowledge about the existing dictionaries, glossaries and other papers and publications in the field of forestry."  (not online)
