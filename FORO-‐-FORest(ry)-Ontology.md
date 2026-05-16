@@ -6,7 +6,9 @@ Originally a project gathering information about Forestry information management
 
 **Objective:** We should progress towards the age of AI by transforming the knowledge kneaded in the classifications.  The first task seems to be to identify the concepts in the categories and build a new ontological hierarchy out of them.  In a good case the basic structure would be similar to other existing and related ontologies so that mappings and relationships between them could be created.  
 
-After you create the **ontology**, you need add data with instances of the ontology classes to create a **knowledge graph**.
+After you create the **ontology**, you need add data with instances of the ontology classes to create a **knowledge graph**.  
+
+While analyzing the original data of classifications and vocabularies it will be important to identify the distinctive "classes" and "individuals" within them.  To enrich the graph, you will need to add additional relationship properties between the classes and between the individuals (eg. host--parasite, predator-prey, herbivore--plant,  soil--forest type, forest type--indicator species, species--geopgraphical area, etc.) 
 
 ### Data sources
 
