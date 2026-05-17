@@ -27,6 +27,7 @@ Wikidata concepts: "forest terminology" [Q81844856](http://www.wikidata.org/enti
    - [Fire in Forests](https://www.metsakeskus.fi/en/open-forest-and-nature-information/glossaries-and-standards/glossary-of-forest-terms/fire-in-forests-glossary) (published 31.8.2022)
 - FAO Global Forest Resources Assessment 2020 [Terms and Definitions FRA 2020](https://openknowledge.fao.org/server/api/core/bitstreams/531a9e1b-596d-4b07-b9fd-3103fb4d0e72/content)
 - FAO Forest Resources Assessment Working Paper 194 [Terms and Definitions FRA 2025](https://www.fao.org/3/cc4691en/cc4691en.pdf)
+- FAO, 2022. [Classification of forest products 2022](https://openknowledge.fao.org/items/7fd9e7f1-205b-4b14-a3d8-11cfba2c39de). Rome. https://doi.org/10.4060/cb8216en
 - [Lexicon Forestale](http://hdl.handle.net/10138/27720)  (1979) - fi-sv-en-de-ru
 - [Compilation of forestry terms and definitions](https://efi.int/sites/default/files/files/publication-bank/2018/ir_06.pdf), European Forest Institute, Internal Report No. 6, 2002
 - [IV A hierarchical terminology for more or less natural forests in relation to sustainable management and biodiversity conservation](https://www.fao.org/4/Y4171E/Y4171E54.htm) by Erik Buchwald. Prepared September 2002 for Forest Ecology and Management. SECOND EXPERT MEETING ON HARMONIZING FOREST-RELATED DEFINITIONS FOR USE BY VARIOUS STAKEHOLDERS. Note: Copyright FAO.
